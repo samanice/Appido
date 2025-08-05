@@ -1,0 +1,175 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    vertical-align: baseline;
+    font-family: Vazir;
+}
+
+@font-face{
+    font-family: Vazir;
+    src: url('./font/Vazir-Medium.eot') format('eot'),
+    url('./font/Vazir-Medium.woff') format('woff'),
+    url('./font/Vazir-Medium.woff2') format('woff2');
+    font-weight: normal;
+}
+
+body{
+    margin: 0;
+    background-color: #e5e8ea;
+    color: #8b8a8a;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    direction: ltr;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img{
+    width: 500px;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+    margin-right: 300px;
+    direction: rtl;
+}
+
+nav a{
+    text-decoration: none;
+    color: #828080;
+    font-weight: 500;
+    font-size: 20px;
+    position: relative;
+}
+
+nav a:hover{
+    color: #000000;
+}
+
+nav a::after{
+    content: "";
+    position: absolute;
+    bottom: -5px; 
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #00b4ff;
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after{
+    width: 100%;
+}
+
+.register-btn{
+    background-color: #00b4ff;
+    color: white;
+    font-weight: bold;
+    box-shadow: 3px 3px 10px #ababab;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    direction: ltr;
+}
+
+.register-btn .icon{
+    width: 30px;
+    height: 30px;
+}
+
+.register-btn:hover{
+    background-color: #00a8e6;
+}
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 10px 200px;
+    position: relative;
+}
+
+.hero-text{
+    max-width: 700px;
+    margin-top: 80px;
+}
+
+.hero-text h1{
+    font-size: 45px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+.hero-text .blue{
+    color: #00b4ff;
+}
+
+.hero-text p{
+    font-size: 30px;
+    color: #878686;
+    margin-top: 15px;
+}
+
+.hero-image img{
+    width: 600px;
+    position: absolute;
+    right: 200px;
+    top: 50px;
+    z-index: 5;
+}
+
+.sidebar{
+    position: fixed;
+    top: 40%;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar button{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    background-color: #c2bdbd;
+    border: none;
+    padding: 30px 30px;
+    cursor: pointer;
+    border-radius: 0 20px 20px 0;
+    font-size: 16px;
+}
+
+.social-icons{
+    display: flex;
+    gap: 70px;
+    background-color: #001f36;
+    margin-top: 233px;
+    padding: 20px 200px 20px 200px;
+    justify-content: end;
+    z-index: 1;
+}
+
+.social-icons img{
+    width: 70px;
+    cursor: pointer;
+}
